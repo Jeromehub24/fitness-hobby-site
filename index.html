@@ -2,61 +2,103 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Fitness Hobby</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <div class="page-shell">
+        <header class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">Jeremiah's Hobby Site</p>
+                <h1>Fitness and Strength Training</h1>
+                <p class="intro">
+                    Training gives me structure, discipline, and a way to keep
+                    improving week after week. I enjoy building strength,
+                    staying active, and learning how small routines create big
+                    results over time.
+                </p>
+                <nav class="site-nav" aria-label="Section links">
+                    <a href="#routine">Routine</a>
+                    <a href="#benefits">Benefits</a>
+                    <a href="#gear">Gear</a>
+                </nav>
+            </div>
 
-<header>
-    <h1>Fitness & Strength Training</h1>
-    <p>Why I love going to the gym</p>
-</header>
+            <figure class="hero-figure">
+                <img
+                    src="assets/gym-scene.svg"
+                    alt="Illustration of gym equipment including a barbell and bench"
+                >
+                <figcaption>One of my favorite ways to reset and refocus.</figcaption>
+            </figure>
+        </header>
 
-<nav>
-    <a href="#routine">Routine</a> |
-    <a href="#benefits">Benefits</a> |
-    <a href="#gear">Gear</a>
-</nav>
+        <main class="content-grid">
+            <section class="panel" id="routine">
+                <h2>My Weekly Routine</h2>
+                <div class="card-list">
+                    <article class="card">
+                        <h3>Strength Sessions</h3>
+                        <p>
+                            I build my week around compound lifts such as
+                            squats, deadlifts, bench press, and rows.
+                        </p>
+                    </article>
+                    <article class="card">
+                        <h3>Conditioning Work</h3>
+                        <p>
+                            Incline walking, cycling, and short interval work
+                            help me improve endurance without losing focus on
+                            strength.
+                        </p>
+                    </article>
+                    <article class="card">
+                        <h3>Recovery Habits</h3>
+                        <p>
+                            Good sleep, stretching, and consistent hydration are
+                            just as important as the workouts themselves.
+                        </p>
+                    </article>
+                </div>
+            </section>
 
-<main>
+            <section class="panel spotlight" id="benefits">
+                <h2>Why Fitness Matters to Me</h2>
+                <p>
+                    Fitness improves my confidence, mental sharpness, and
+                    self-discipline. It teaches me to stay patient, work
+                    through discomfort, and keep showing up.
+                </p>
+                <ul class="benefit-list">
+                    <li>Builds consistency and self-belief</li>
+                    <li>Improves focus and stress management</li>
+                    <li>Keeps me motivated to keep growing</li>
+                </ul>
+            </section>
 
-    <section id="routine">
-        <h2>My Weekly Routine</h2>
+            <section class="panel" id="gear">
+                <h2>My Favorite Gym Gear</h2>
+                <div class="gear-grid">
+                    <article class="gear-item">
+                        <h3>Training Shoes</h3>
+                        <p>Stable shoes make lifting safer and more comfortable.</p>
+                    </article>
+                    <article class="gear-item">
+                        <h3>Water Bottle</h3>
+                        <p>Hydration helps me stay consistent through each session.</p>
+                    </article>
+                    <article class="gear-item">
+                        <h3>Notebook</h3>
+                        <p>I like tracking my lifts so I can see real progress.</p>
+                    </article>
+                </div>
+            </section>
+        </main>
 
-        <article>
-            <h3>Strength Training</h3>
-            <p>I focus on compound lifts like squats, deadlifts, and bench press.</p>
-        </article>
-
-        <article>
-            <h3>Cardio</h3>
-            <p>I use incline walking and cycling to improve endurance.</p>
-        </article>
-    </section>
-
-    <section id="benefits">
-        <h2>Why Fitness Matters to Me</h2>
-
-        <aside>
-            <p>Fitness helps me stay disciplined, confident, and mentally sharp.</p>
-        </aside>
-
-        <p>Training consistently has improved both my physical and mental health.</p>
-    </section>
-
-    <section id="gear">
-        <h2>My Favorite Gym Gear</h2>
-
-        <figure>
-            <img src="https://via.placeholder.com/300" alt="Gym equipment">
-            <figcaption>Essential gym equipment</figcaption>
-        </figure>
-    </section>
-
-</main>
-
-<footer>
-    <p>&copy; 2026 Jeremiah Barker | Built with semantic HTML</p>
-</footer>
-
+        <footer class="site-footer">
+            <p>&copy; 2026 Jeremiah Barker | Built with HTML and CSS</p>
+        </footer>
+    </div>
 </body>
 </html>
